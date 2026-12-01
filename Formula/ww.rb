@@ -5,20 +5,20 @@
 class Ww < Formula
   desc "Workspace-aware git worktree manager"
   homepage "https://github.com/yoskeoka/ww"
-  version "0.6.0"
+  version "0.6.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yoskeoka/ww/releases/download/v0.6.0/ww_0.6.0_darwin_amd64.zip"
-      sha256 "3381c0cd439494a413ac91cd74f3ec5c273b67ff7cbccbf23a265b47e179f104"
+      url "https://github.com/yoskeoka/ww/releases/download/v0.6.2/ww_0.6.2_darwin_amd64.zip"
+      sha256 "9f74683a37d78627dd1c5424d783bae63d44082114c50db34bad83f12038b6a7"
 
       define_method(:install) do
         bin.install "ww"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yoskeoka/ww/releases/download/v0.6.0/ww_0.6.0_darwin_arm64.zip"
-      sha256 "90c7c6088618631515b09f8f455d27e269afba5808a3d981bff6f27d719e2f5c"
+      url "https://github.com/yoskeoka/ww/releases/download/v0.6.2/ww_0.6.2_darwin_arm64.zip"
+      sha256 "9868eed097bc8a607252a0be5d38291ea95095182c6fd451b661cd9aaf494b79"
 
       define_method(:install) do
         bin.install "ww"
@@ -28,15 +28,15 @@ class Ww < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yoskeoka/ww/releases/download/v0.6.0/ww_0.6.0_linux_amd64.tar.gz"
-      sha256 "9472a0056306b8276d71190ea0b83df45a4a64763c4d61e55af73ad0d9a97aea"
+      url "https://github.com/yoskeoka/ww/releases/download/v0.6.2/ww_0.6.2_linux_amd64.tar.gz"
+      sha256 "afc4d42db0d299dd5130aa4e18725473a68c9e48714f413746f28b9dcfddd457"
       define_method(:install) do
         bin.install "ww"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yoskeoka/ww/releases/download/v0.6.0/ww_0.6.0_linux_arm64.tar.gz"
-      sha256 "7092c483b15385e5210956d3164054279f6b16d28fd87ebdc7b12e76a2af5b01"
+      url "https://github.com/yoskeoka/ww/releases/download/v0.6.2/ww_0.6.2_linux_arm64.tar.gz"
+      sha256 "4e9c92fed7a95a6f9ef1028102eed8c3ff235fadb517e6fd60960bba5d021255"
       define_method(:install) do
         bin.install "ww"
       end
